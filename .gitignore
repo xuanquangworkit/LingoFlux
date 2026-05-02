@@ -4,6 +4,21 @@ node_modules/
 # Environment files
 .env
 .env.local
+.env.*
+!.env.example
+
+# Credentials and secrets
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.secret
+*.secrets
+*credentials*
+*credential*
+secrets/
 
 # IDE
 .vscode/
