@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LingoFlux Translator</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="background-glob"></div>
+  <div class="wrap">
+    <header>
+      <div class="header-brand">
+        <img src="../../assets/icons/icon128.png" alt="LingoFlux" class="header-logo">
+        <h1>LingoFlux</h1>
+      </div>
+      <button id="openOptions" class="icon-btn" title="Full Settings">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path
+            d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+          </path>
+        </svg>
+      </button>
+    </header>
+
+    <!-- Tab Navigation -->
+    <div class="tabs">
+      <button class="tab active" data-tab="translate">🌐 Translate</button>
+      <button class="tab" data-tab="settings">⚙️ Settings</button>
+    </div>
+
+    <!-- Translate Tab -->
+    <div class="tab-content active" id="tab-translate">
+      <div class="row">
+        <div class="field-group">
+          <label>From</label>
+          <div class="select-wrapper">
+            <select id="fromLang">
+              <option value="auto">Auto Detect</option>
+              <option value="en">English</option>
+              <option value="vi">Vietnamese</option>
+              <option value="ja">Japanese</option>
+              <option value="ko">Korean</option>
+              <option value="zh">Chinese</option>
+              <option value="fr">French</option>
+              <option value="es">Spanish</option>
+              <option value="de">German</option>
+              <option value="ru">Russian</option>
+              <option value="pt">Portuguese</option>
+              <option value="it">Italian</option>
+              <option value="ar">Arabic</option>
+              <option value="hi">Hindi</option>
+              <option value="th">Thai</option>
+              <option value="id">Indonesian</option>
+            </select>
+            <div class="chevron">▼</div>
+          </div>
+        </div>
+        <div class="arrow-divider">→</div>
+        <div class="field-group">
+          <label>To</label>
+          <div class="select-wrapper">
+            <select id="toLang">
+              <option value="vi">Vietnamese</option>
+              <option value="en">English</option>
+              <option value="ja">Japanese</option>
+              <option value="ko">Korean</option>
+              <option value="zh">Chinese</option>
+              <option value="fr">French</option>
+              <option value="es">Spanish</option>
+              <option value="de">German</option>
+              <option value="ru">Russian</option>
+              <option value="pt">Portuguese</option>
+              <option value="it">Italian</option>
+              <option value="ar">Arabic</option>
+              <option value="hi">Hindi</option>
+              <option value="th">Thai</option>
+              <option value="id">Indonesian</option>
+            </select>
+            <div class="chevron">▼</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="btnSelection" class="primary-btn selection-btn">
+          <span>📝 Translate Selection</span>
+        </button>
+      </div>
+
+      <div class="checkbox-row">
+        <input type="checkbox" id="rememberSettings">
+        <label for="rememberSettings">Remember my choices</label>
+      </div>
+
+      <div class="display-mode-row">
+        <span class="display-mode-label">Display:</span>
+        <div class="display-mode-toggle">
+          <button class="mode-btn active" data-mode="badge" title="Show as badge">🏷️ Badge</button>
+          <button class="mode-btn" data-mode="replace" title="Replace text">✏️ Replace</button>
+        </div>
+      </div>
+
+      <div class="hint">💡 Select text + press <kbd>T</kbd> to translate</div>
+    </div>
+
+    <!-- Settings Tab -->
+    <div class="tab-content" id="tab-settings">
+      <div class="field-group model-field">
+        <label>Model</label>
+        <div class="select-wrapper">
+          <select id="model">
+            <option value="">Loading models...</option>
+          </select>
+          <div class="chevron">▼</div>
+        </div>
+      </div>
+
+      <div class="instruction-section">
+        <div class="instruction-header">
+          <label>💡 Style Instructions</label>
+        </div>
+
+        <!-- Scrollable list of saved instructions -->
+        <div id="savedInstructions" class="instruction-list"></div>
+
+        <!-- Add new instruction -->
+        <div class="add-instruction-form">
+          <textarea id="quickInstruction" placeholder="e.g., Use formal Vietnamese, keep technical terms..."
+            rows="2"></textarea>
+          <div class="instruction-actions">
+            <button id="btnSaveInstruction" class="mini-btn">➕ Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <pre id="status"></pre>
+
+    <!-- Footer -->
+    <div class="popup-footer">
+      <div class="site-info">
+        <span>Active on</span>
+        <span id="currentSite" class="site-name">loading...</span>
+      </div>
+      <label class="toggle-switch">
+        <input type="checkbox" id="enableSelection" checked>
+        <span class="toggle-slider"></span>
+      </label>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>

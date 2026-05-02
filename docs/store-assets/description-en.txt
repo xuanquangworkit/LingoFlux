@@ -1,0 +1,49 @@
+# LingoFlux Translator
+
+AI-powered translation for any webpage. Supports Gemini, Groq, and OpenRouter.
+
+## Features
+
+🌐 **Instant Page Translation**
+Translate entire webpages with one click. Our smart algorithm preserves formatting while delivering accurate translations.
+
+📝 **Selection Translation** 
+Select any text and press T to instantly translate. A floating button appears for mouse users.
+
+🤖 **Multiple AI Providers**
+Choose from Gemini, Groq, or OpenRouter. Each offers free tiers with generous rate limits.
+
+⚡ **Smart Fallback**
+When one model hits rate limits, LingoFlux automatically switches to alternatives. No interruptions.
+
+💡 **Custom Instructions**
+Add per-site style guides: "Use formal Vietnamese", "Keep brand names", "Technical audience".
+
+🌍 **20+ Languages**
+English, Vietnamese, Japanese, Korean, Chinese, French, Spanish, German, Russian, and more.
+
+🎨 **Beautiful Dark UI**
+Modern, clean interface that looks great day or night.
+
+## Free API Keys
+
+Get started for free with generous rate limits:
+• Groq: 30 requests/minute, 14,400/day
+• OpenRouter: 20 requests/minute
+• Gemini: 15 requests/minute, 1,500/day
+
+## Privacy
+
+• No data collection
+• API keys stored locally
+• No external tracking
+• Open source
+
+## Permissions
+
+• "Read and change all your data on all websites" - Required to translate page content
+• "Storage" - Save your settings and API keys locally
+
+## Support
+
+GitHub: https://github.com/xuanquangIT/AI-Translate-Extension

@@ -1,0 +1,58 @@
+{
+  "extensionName": {
+    "message": "LingoFlux Translator",
+    "description": "Tên của tiện ích mở rộng"
+  },
+  "extensionDescription": {
+    "message": "Dịch thuật AI cho mọi trang web. Hỗ trợ Gemini, Groq và OpenRouter. Dịch toàn bộ trang hoặc văn bản được chọn ngay lập tức.",
+    "description": "Mô tả tiện ích mở rộng hiển thị trên trang tiện ích của trình duyệt và cửa hàng web"
+  },
+  "translatePage": {
+    "message": "Dịch Trang",
+    "description": "Văn bản nút để dịch toàn bộ trang"
+  },
+  "translateSelection": {
+    "message": "Dịch Lựa Chọn",
+    "description": "Văn bản nút để dịch văn bản được chọn"
+  },
+  "restoreOriginal": {
+    "message": "Khôi Phục Gốc",
+    "description": "Văn bản nút để khôi phục nội dung trang gốc"
+  },
+  "settings": {
+    "message": "Cài Đặt",
+    "description": "Nhãn tab cài đặt"
+  },
+  "apiKeys": {
+    "message": "Khóa API",
+    "description": "Tiêu đề phần khóa API"
+  },
+  "sourceLanguage": {
+    "message": "Ngôn Ngữ Nguồn",
+    "description": "Nhãn cho bộ chọn ngôn ngữ nguồn"
+  },
+  "targetLanguage": {
+    "message": "Ngôn Ngữ Đích",
+    "description": "Nhãn cho bộ chọn ngôn ngữ đích"
+  },
+  "autoDetect": {
+    "message": "Tự Động Phát Hiện",
+    "description": "Tùy chọn tự động phát hiện ngôn ngữ"
+  },
+  "translating": {
+    "message": "Đang dịch...",
+    "description": "Thông báo trạng thái khi đang dịch"
+  },
+  "translated": {
+    "message": "Đã dịch!",
+    "description": "Thông báo trạng thái khi dịch xong"
+  },
+  "error": {
+    "message": "Lỗi",
+    "description": "Tiền tố lỗi"
+  },
+  "noApiKey": {
+    "message": "Chưa cấu hình khóa API",
+    "description": "Lỗi khi chưa đặt khóa API"
+  }
+}
